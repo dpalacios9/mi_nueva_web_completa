@@ -1,0 +1,24 @@
+http://localhost/mi_nueva_web/public/registro.php
+
+
+http://192.168.1.30/mi_nueva_web/public/registro.php
+
+
+
+http://192.168.1.30/mi_nueva_web/public/login.php
+
+
+http://localhost/phpmyadmin/index.php?route=/database/sql&db=proyecto_web_seguro
+
+
+
+¿Qué probar ahora desde tu celular?
+Entra a http://192.168.1.30/mi_nueva_web/public/registro.php.
+
+Crea una cuenta nueva con una contraseña que recuerdes.
+
+Al terminar, te enviará a tu perfil (index.php). Dale clic al botón de "Salir" (que ahora ya funciona porque creamos logout.php).
+
+Intenta entrar de nuevo usando el nuevo login.php.
+
+
